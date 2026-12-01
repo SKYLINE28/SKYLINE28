@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="SKYLINE28 Retro 90s Synthwave OS Banner">
+  <defs>
+    <linearGradient id="titlebarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e0c4a"/>
+      <stop offset="55%" stop-color="#7b2cbf"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d0221"/>
+      <stop offset="65%" stop-color="#180b36"/>
+      <stop offset="100%" stop-color="#2a0a4a"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb703"/>
+      <stop offset="55%" stop-color="#ff6d00"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#180b36"/>
+      <stop offset="100%" stop-color="#0a0118"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="viewportClip">
+      <rect x="10" y="54" width="880" height="214"/>
+    </clipPath>
+    <clipPath id="sunClip">
+      <circle cx="450" cy="182" r="68"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'Courier New', 'Lucida Console', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .ui { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.42; }
+        50% { opacity: 0.72; }
+      }
+      .star-a { animation: twinkle 3.1s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.3s ease-in-out 1.1s infinite; }
+      .star-c { animation: twinkle 2.7s ease-in-out 0.6s infinite; }
+      .sun-halo { animation: pulseGlow 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Dark Frame -->
+  <rect x="0" y="0" width="900" height="300" fill="#1b102e"/>
+
+  <!-- Windows 95 Beveled Chrome -->
+  <rect x="2" y="2" width="896" height="296" fill="#c4c2d0"/>
+  <path d="M2,298 L2,2 L898,2" fill="none" stroke="#f0eef8" stroke-width="2"/>
+  <path d="M898,2 L898,298 L2,298" fill="none" stroke="#5c5470" stroke-width="2"/>
+
+  <!-- Active Titlebar -->
+  <rect x="6" y="6" width="888" height="24" fill="url(#titlebarGrad)"/>
+  <rect x="12" y="11" width="14" height="14" fill="#0d0221" stroke="#00f5d4" stroke-width="1.2"/>
+  <rect x="15" y="14" width="8" height="4" fill="#ff2a85"/>
+  <text x="34" y="22" fill="#f0eef8" font-size="12" font-weight="700" class="mono">C:\SKYLINE28\BOOT.EXE — SKYLINE '95 OS</text>
+
+  <!-- Titlebar Controls [_] [□] [X] -->
+  <g transform="translate(826, 9)">
+    <rect x="0" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M0,18 L0,0 L18,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <rect x="4" y="12" width="10" height="2" fill="#1b102e"/>
+
+    <rect x="21" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M21,18 L21,0 L39,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <rect x="25" y="4" width="10" height="10" fill="none" stroke="#1b102e" stroke-width="1.5"/>
+    <line x1="25" y1="5" x2="35" y2="5" stroke="#1b102e" stroke-width="2"/>
+
+    <rect x="42" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M42,18 L42,0 L60,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <path d="M46,5 L56,13 M56,5 L46,13" stroke="#1b102e" stroke-width="1.8"/>
+  </g>
+
+  <!-- Classic Menu Bar -->
+  <rect x="6" y="31" width="888" height="21" fill="#c4c2d0"/>
+  <text x="16" y="45" fill="#1b102e" font-size="11.5" font-weight="600" class="ui">File    Edit    View    System    Help</text>
+  <line x1="6" y1="52" x2="894" y2="52" stroke="#5c5470" stroke-width="1"/>
+
+  <!-- Recessed Viewport Frame -->
+  <rect x="8" y="52" width="884" height="218" fill="#5c5470"/>
+  <path d="M892,52 L892,270 L8,270" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+
+  <!-- Synthwave Viewport -->
+  <g clip-path="url(#viewportClip)">
+    <rect x="10" y="54" width="880" height="142" fill="url(#skyGrad)"/>
+
+    <!-- Twinkling Pixel Stars -->
+    <rect x="64" y="74" width="3" height="3" fill="#e8e4f8" class="star-a"/>
+    <rect x="132" y="96" width="2" height="2" fill="#00f5d4" class="star-b"/>
+    <rect x="210" y="68" width="3" height="3" fill="#ff2a85" class="star-c"/>
+    <rect x="288" y="88" width="2" height="2" fill="#e8e4f8" class="star-a"/>
+    <rect x="342" y="72" width="2" height="2" fill="#ffb703" class="star-b"/>
+    <rect x="558" y="70" width="2" height="2" fill="#00f5d4" class="star-c"/>
+    <rect x="625" y="92" width="3" height="3" fill="#e8e4f8" class="star-a"/>
+    <rect x="708" y="66" width="3" height="3" fill="#ff2a85" class="star-b"/>
+    <rect x="782" y="98" width="2" height="2" fill="#e8e4f8" class="star-c"/>
+    <rect x="842" y="75" width="3" height="3" fill="#00f5d4" class="star-a"/>
+
+    <!-- Synthwave Segmented Sunset Sun -->
+    <circle cx="450" cy="182" r="82" fill="#ff2a85" class="sun-halo" opacity="0.35"/>
+    <g clip-path="url(#sunClip)">
+      <rect x="370" y="106" width="160" height="150" fill="url(#sunGrad)"/>
+      <!-- Horizon Cutouts -->
+      <rect x="370" y="156" width="160" height="3" fill="#180b36"/>
+      <rect x="370" y="165" width="160" height="4" fill="#180b36"/>
+      <rect x="370" y="175" width="160" height="5" fill="#180b36"/>
+      <rect x="370" y="186" width="160" height="7" fill="#180b36"/>
+    </g>
+
+    <!-- Skyline Silhouette (nod to SKYLINE28) -->
+    <polygon points="10,196 10,172 38,172 38,158 58,158 58,176 82,176 82,148 112,148 112,168 136,168 136,160 158,160 158,180 190,180 190,152 214,152 214,174 244,174 244,165 274,165 274,182 320,182 355,170 390,184 510,184 548,170 584,182 622,182 622,162 648,162 648,176 678,176 678,146 710,146 710,168 742,168 742,155 768,155 768,175 798,175 798,150 828,150 828,170 858,170 858,160 890,160 890,196" fill="#0d0221" stroke="#7b2cbf" stroke-width="1"/>
+
+    <!-- Neon Floor & Perspective Grid -->
+    <rect x="10" y="196" width="880" height="72" fill="url(#floorGrad)"/>
+    <line x1="10" y1="196" x2="890" y2="196" stroke="#00f5d4" stroke-width="2"/>
+
+    <!-- Horizontal Grid Lines -->
+    <line x1="10" y1="204" x2="890" y2="204" stroke="#ff2a85" stroke-opacity="0.55" stroke-width="1"/>
+    <line x1="10" y1="215" x2="890" y2="215" stroke="#ff2a85" stroke-opacity="0.5" stroke-width="1"/>
+    <line x1="10" y1="229" x2="890" y2="229" stroke="#ff2a85" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="10" y1="246" x2="890" y2="246" stroke="#ff2a85" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="10" y1="265" x2="890" y2="265" stroke="#ff2a85" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Perspective Spokes -->
+    <g stroke="#00f5d4" stroke-opacity="0.42" stroke-width="1">
+      <line x1="450" y1="196" x2="450" y2="268"/>
+      <line x1="410" y1="196" x2="310" y2="268"/>
+      <line x1="370" y1="196" x2="170" y2="268"/>
+      <line x1="330" y1="196" x2="30" y2="268"/>
+      <line x1="290" y1="196" x2="-90" y2="268"/>
+      <line x1="490" y1="196" x2="590" y2="268"/>
+      <line x1="530" y1="196" x2="730" y2="268"/>
+      <line x1="570" y1="196" x2="870" y2="268"/>
+      <line x1="610" y1="196" x2="990" y2="268"/>
+    </g>
+
+    <!-- Center Backdrop Plate for Crisp Readability -->
+    <rect x="178" y="76" width="544" height="122" rx="4" fill="#0d0221" fill-opacity="0.72" stroke="#ff2a85" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Chromatic Title: SKYLINE28 -->
+    <text x="453" y="130" text-anchor="middle" fill="#ff2a85" font-size="48" font-weight="900" letter-spacing="8" class="mono">SKYLINE28</text>
+    <text x="448" y="128" text-anchor="middle" fill="#00f5d4" font-size="48" font-weight="900" letter-spacing="8" class="mono">SKYLINE28</text>
+    <text x="450" y="129" text-anchor="middle" fill="#f0eef8" font-size="48" font-weight="900" letter-spacing="8" class="mono">SKYLINE28</text>
+
+    <!-- Subtitle & Role -->
+    <text x="450" y="156" text-anchor="middle" fill="#00f5d4" font-size="13.5" font-weight="700" letter-spacing="2" class="mono">DAMAR RIFALDI MUTAKIN  •  INFORMATICS @ ITERA</text>
+    <text x="450" y="179" text-anchor="middle" fill="#ffb703" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">PROGRAMMER  |  VIDEO EDITOR  |  GFX &amp; PIXEL DESIGNER</text>
+
+    <!-- Subtle CRT Scanline Overlay -->
+    <rect x="10" y="54" width="880" height="214" fill="url(#scanlines)"/>
+  </g>
+
+  <!-- Recessed Bottom Status Bar -->
+  <rect x="8" y="274" width="230" height="18" fill="#b4b0c2" stroke="#5c5470" stroke-width="1"/>
+  <rect x="242" y="274" width="440" height="18" fill="#b4b0c2" stroke="#5c5470" stroke-width="1"/>
+  <rect x="686" y="274" width="206" height="18" fill="#b4b0c2" stroke="#5c5470" stroke-width="1"/>
+  <text x="16" y="287" fill="#1b102e" font-size="10.5" font-weight="700" class="mono">● STATUS: ONLINE</text>
+  <text x="252" y="287" fill="#1b102e" font-size="10.5" class="mono">"Hal Besar Dimulai Dari Hal Kecil"</text>
+  <text x="696" y="287" fill="#1b102e" font-size="10.5" font-weight="700" class="mono">PALEMBANG, ID • 95 OS</text>
+</svg>

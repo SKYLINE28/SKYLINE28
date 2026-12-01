@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="SKYLINE28 System Info Window">
+  <defs>
+    <linearGradient id="aboutTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e0c4a"/>
+      <stop offset="60%" stop-color="#7b2cbf"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <linearGradient id="crtBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d0221"/>
+      <stop offset="100%" stop-color="#180b36"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Courier New', 'Lucida Console', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.05s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Dark Border -->
+  <rect x="0" y="0" width="900" height="270" fill="#1b102e"/>
+
+  <!-- Windows 95 Beveled Chrome -->
+  <rect x="2" y="2" width="896" height="266" fill="#c4c2d0"/>
+  <path d="M2,268 L2,2 L898,2" fill="none" stroke="#f0eef8" stroke-width="2"/>
+  <path d="M898,2 L898,268 L2,268" fill="none" stroke="#5c5470" stroke-width="2"/>
+
+  <!-- Active Titlebar -->
+  <rect x="6" y="6" width="888" height="24" fill="url(#aboutTitleGrad)"/>
+  <rect x="12" y="11" width="14" height="14" fill="#0d0221" stroke="#00f5d4" stroke-width="1.2"/>
+  <rect x="15" y="14" width="8" height="8" fill="#00f5d4"/>
+  <text x="34" y="22" fill="#f0eef8" font-size="12" font-weight="700" class="mono">C:\SKYLINE28\SYSTEM_INFO.EXE — User Profile</text>
+
+  <!-- Titlebar Controls [_] [□] [X] -->
+  <g transform="translate(826, 9)">
+    <rect x="0" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M0,18 L0,0 L18,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <rect x="4" y="12" width="10" height="2" fill="#1b102e"/>
+
+    <rect x="21" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M21,18 L21,0 L39,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <rect x="25" y="4" width="10" height="10" fill="none" stroke="#1b102e" stroke-width="1.5"/>
+
+    <rect x="42" y="0" width="18" height="18" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+    <path d="M42,18 L42,0 L60,0" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+    <path d="M46,5 L56,13 M56,5 L46,13" stroke="#1b102e" stroke-width="1.8"/>
+  </g>
+
+  <!-- Left Panel: ID_CARD.SYS -->
+  <rect x="10" y="36" width="286" height="222" fill="url(#crtBg)" stroke="#5c5470" stroke-width="1.5"/>
+  <rect x="10" y="36" width="286" height="22" fill="#24114c"/>
+  <text x="20" y="51" fill="#00f5d4" font-size="11" font-weight="700" class="mono">[ ID_CARD.SYS ]</text>
+
+  <!-- Retro CRT Computer Vector Icon -->
+  <g transform="translate(106, 68)">
+    <!-- Monitor Casing -->
+    <rect x="0" y="0" width="94" height="66" rx="4" fill="#c4c2d0" stroke="#f0eef8" stroke-width="1.5"/>
+    <rect x="7" y="7" width="80" height="50" rx="2" fill="#0d0221" stroke="#5c5470" stroke-width="1.5"/>
+    <!-- Screen Graphics -->
+    <line x1="12" y1="42" x2="82" y2="42" stroke="#ff2a85" stroke-width="1.5"/>
+    <circle cx="47" cy="28" r="10" fill="#ffb703"/>
+    <rect x="35" y="29" width="24" height="2" fill="#0d0221"/>
+    <rect x="35" y="34" width="24" height="2" fill="#0d0221"/>
+    <text x="47" y="52" text-anchor="middle" fill="#00f5d4" font-size="8.5" font-weight="700" class="mono">SKYLINE'95</text>
+    <!-- Monitor Stand -->
+    <rect x="34" y="66" width="26" height="6" fill="#9e9ab0"/>
+    <rect x="20" y="72" width="54" height="6" fill="#c4c2d0" stroke="#5c5470" stroke-width="1"/>
+  </g>
+
+  <!-- Identity Spec Rows -->
+  <g transform="translate(22, 162)" class="mono" font-size="11.5">
+    <text x="0" y="0" fill="#ff2a85" font-weight="700">HANDLE :</text>
+    <text x="68" y="0" fill="#e8e4f8">SKYLINE28</text>
+
+    <text x="0" y="20" fill="#ff2a85" font-weight="700">NAME   :</text>
+    <text x="68" y="20" fill="#e8e4f8">Damar R. Mutakin</text>
+
+    <text x="0" y="40" fill="#ff2a85" font-weight="700">CAMPUS :</text>
+    <text x="68" y="40" fill="#00f5d4">ITERA (Informatics)</text>
+
+    <text x="0" y="60" fill="#ff2a85" font-weight="700">BASE   :</text>
+    <text x="68" y="60" fill="#e8e4f8">Palembang, Indonesia</text>
+
+    <text x="0" y="80" fill="#ffb703" font-weight="700">PERSONA:</text>
+    <text x="68" y="80" fill="#9e95c4">Ubi Cilembu / GF LINE28</text>
+  </g>
+
+  <!-- Right Panel: TERMINAL.SH -->
+  <rect x="304" y="36" width="586" height="222" fill="url(#crtBg)" stroke="#5c5470" stroke-width="1.5"/>
+  <rect x="304" y="36" width="586" height="22" fill="#24114c"/>
+  <text x="316" y="51" fill="#ff2a85" font-size="11" font-weight="700" class="mono">[ TERMINAL.SH — bash 95.28 ]</text>
+  <circle cx="852" cy="47" r="4" fill="#ff2a85"/>
+  <circle cx="865" cy="47" r="4" fill="#ffb703"/>
+  <circle cx="878" cy="47" r="4" fill="#00f5d4"/>
+
+  <g transform="translate(318, 78)" class="mono" font-size="12">
+    <text x="0" y="0" fill="#00f5d4" font-weight="700">skyline28@itera:~$</text>
+    <text x="142" y="0" fill="#e8e4f8">whoami</text>
+    <text x="0" y="20" fill="#ffb703">&gt; Informatics Student &amp; Creative Developer (Code + Visuals)</text>
+
+    <text x="0" y="48" fill="#00f5d4" font-weight="700">skyline28@itera:~$</text>
+    <text x="142" y="48" fill="#e8e4f8">cat interests.cfg</text>
+    <text x="0" y="68" fill="#e8e4f8">&gt; Web Dev • Backend • Algorithms • Open Source • Pixel/Video GFX</text>
+
+    <text x="0" y="96" fill="#00f5d4" font-weight="700">skyline28@itera:~$</text>
+    <text x="142" y="96" fill="#e8e4f8">./status.sh</text>
+    <text x="0" y="116" fill="#e8e4f8">&gt; Learning &amp; building software, web apps, and visual media</text>
+
+    <text x="0" y="144" fill="#00f5d4" font-weight="700">skyline28@itera:~$</text>
+    <text x="142" y="144" fill="#e8e4f8">echo $FUN_FACT</text>
+    <text x="0" y="164" fill="#ff2a85">&gt; "I debug with print() and I'm proud of it"</text>
+    <rect x="330" y="153" width="8" height="13" fill="#00f5d4" class="cursor"/>
+  </g>
+</svg>

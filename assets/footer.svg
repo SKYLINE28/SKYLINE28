@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="900" height="76" role="img" aria-label="SKYLINE95 Retro Desktop Taskbar Footer">
+  <defs>
+    <linearGradient id="taskbarTray" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#180b36"/>
+      <stop offset="100%" stop-color="#2a0a4a"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Courier New', 'Lucida Console', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .ui { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer Dark Border -->
+  <rect x="0" y="0" width="900" height="76" fill="#1b102e"/>
+
+  <!-- Top Quote Strip -->
+  <rect x="2" y="2" width="896" height="28" fill="url(#taskbarTray)"/>
+  <text x="450" y="20" text-anchor="middle" fill="#e8e4f8" font-size="11.5" font-style="italic" class="mono">"First, solve the problem. Then, write the code." — John Johnson</text>
+
+  <!-- Classic Windows 95 Taskbar -->
+  <rect x="2" y="32" width="896" height="42" fill="#c4c2d0"/>
+  <line x1="2" y1="32" x2="898" y2="32" stroke="#f0eef8" stroke-width="2"/>
+
+  <!-- START Button -->
+  <rect x="8" y="38" width="96" height="30" fill="#c4c2d0" stroke="#5c5470" stroke-width="1.5"/>
+  <path d="M8,68 L8,38 L104,38" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+  <rect x="16" y="45" width="7" height="7" fill="#ff2a85"/>
+  <rect x="24" y="45" width="7" height="7" fill="#00f5d4"/>
+  <rect x="16" y="53" width="7" height="7" fill="#ffb703"/>
+  <rect x="24" y="53" width="7" height="7" fill="#7b2cbf"/>
+  <text x="38" y="58" fill="#1b102e" font-size="12" font-weight="800" class="ui">START</text>
+
+  <!-- Active Window Tabs -->
+  <rect x="114" y="38" width="136" height="30" fill="#b4b0c2" stroke="#5c5470" stroke-width="1.5"/>
+  <rect x="122" y="47" width="8" height="8" fill="#ff2a85"/>
+  <text x="136" y="57" fill="#1b102e" font-size="11" font-weight="700" class="mono">BOOT.EXE</text>
+
+  <rect x="256" y="38" width="148" height="30" fill="#c4c2d0" stroke="#5c5470" stroke-width="1.5"/>
+  <path d="M256,68 L256,38 L404,38" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+  <rect x="264" y="47" width="8" height="8" fill="#ffb703"/>
+  <text x="278" y="57" fill="#1b102e" font-size="11" font-weight="700" class="mono">PROJECTS.DIR</text>
+
+  <rect x="410" y="38" width="160" height="30" fill="#c4c2d0" stroke="#5c5470" stroke-width="1.5"/>
+  <path d="M410,68 L410,38 L570,38" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+  <rect x="418" y="47" width="8" height="8" fill="#00f5d4"/>
+  <text x="432" y="57" fill="#1b102e" font-size="11" font-weight="700" class="mono">TELEMETRY.EXE</text>
+
+  <!-- System Tray -->
+  <rect x="740" y="38" width="152" height="30" fill="#b4b0c2" stroke="#5c5470" stroke-width="1.5"/>
+  <path d="M892,38 L892,68 L740,68" fill="none" stroke="#f0eef8" stroke-width="1.5"/>
+  <circle cx="756" cy="53" r="5" fill="#00f5d4"/>
+  <text x="768" y="57" fill="#1b102e" font-size="11" font-weight="700" class="mono">SKYLINE • ID '95</text>
+</svg>
